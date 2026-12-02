@@ -1,0 +1,96 @@
+.card {
+  position: relative;
+  width: 100%;
+  max-width: var(--container-max);
+  background: linear-gradient(180deg, var(--cream-bg) 0%, var(--cream-warm) 100%);
+  color: var(--ink-dark);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 1.25rem;
+  border: 2px solid var(--gold-main);
+  box-shadow:
+    0 0 0 5px rgba(217, 167, 74, 0.2),
+    0 22px 50px rgba(0, 0, 0, 0.5),
+    inset 0 0 0 6px rgba(255, 255, 255, 0.65),
+    inset 0 0 0 7px rgba(217, 167, 74, 0.45);
+  animation: cardEnter 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.wide {
+  max-width: var(--container-wide);
+}
+
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.ornament {
+  position: absolute;
+  font-size: 1rem;
+  color: var(--gold-main);
+  opacity: 0.7;
+  pointer-events: none;
+  line-height: 1;
+}
+
+.tl { top: 12px; left: 14px; }
+.tr { top: 12px; right: 14px; }
+.bl { bottom: 12px; left: 14px; }
+.br { bottom: 12px; right: 14px; }
+
+.cornerBadge {
+  position: absolute;
+  top: -15px;
+  right: 12px;
+  z-index: 3;
+  max-width: calc(100% - 24px);
+}
+
+@media (min-width: 680px) {
+  .card {
+    padding: 2.25rem 2.5rem;
+  }
+
+  .ornament {
+    font-size: 1.15rem;
+  }
+
+  .tl { top: 16px; left: 18px; }
+  .tr { top: 16px; right: 18px; }
+  .bl { bottom: 16px; left: 18px; }
+  .br { bottom: 16px; right: 18px; }
+
+  .cornerBadge {
+    top: -16px;
+    right: -12px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    padding: 2.85rem 3.35rem;
+  }
+
+  .cornerBadge {
+    top: -18px;
+    right: -16px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .card {
+    padding: 3.15rem 3.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    animation: none;
+  }
+}

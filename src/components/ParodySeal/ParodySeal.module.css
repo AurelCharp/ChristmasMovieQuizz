@@ -1,0 +1,26 @@
+.seal {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: linear-gradient(135deg, #fff1ba 0%, #e1ae45 55%, #b57c1f 100%);
+  color: #3a1118;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid #fff5d6;
+  box-shadow:
+    0 6px 16px rgba(44, 19, 23, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  transform: rotate(3deg);
+  white-space: nowrap;
+}
+
+@media (min-width: 1024px) {
+  .seal {
+    font-size: 0.78rem;
+    padding: 0.48rem 1.05rem;
+  }
+}

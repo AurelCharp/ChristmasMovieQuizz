@@ -1,0 +1,89 @@
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.25rem;
+  padding: 0.5rem 0.25rem;
+}
+
+.trophy {
+  font-size: 3.4rem;
+  line-height: 1;
+  filter: drop-shadow(0 6px 14px rgba(157, 109, 31, 0.4));
+}
+
+.scoreRing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem 2.25rem;
+  background: linear-gradient(145deg, #630f20 0%, #3d0712 100%);
+  border: 2.5px solid var(--gold-main);
+  border-radius: var(--radius-md);
+  color: var(--gold-light);
+  box-shadow: 0 12px 26px rgba(44, 19, 23, 0.3);
+}
+
+.scoreNumber {
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 7vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.scoreSub {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-top: 0.4rem;
+  opacity: 0.9;
+}
+
+.rankTitle {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.5rem, 4.5vw, 2.2rem);
+  font-weight: 800;
+  color: var(--bg-crimson);
+  margin: 0;
+}
+
+.rankDesc {
+  margin: 0;
+  max-width: 56ch;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink-dark);
+}
+
+.ctaWrap {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 1024px) {
+  .stage {
+    gap: 1.65rem;
+    padding: 1rem 0.75rem;
+  }
+
+  .trophy {
+    font-size: 4rem;
+  }
+
+  .scoreRing {
+    padding: 1.5rem 3rem;
+  }
+
+  .rankDesc {
+    font-size: 1.08rem;
+    line-height: 1.75;
+  }
+
+  .ctaWrap {
+    margin-top: 0.85rem;
+  }
+}

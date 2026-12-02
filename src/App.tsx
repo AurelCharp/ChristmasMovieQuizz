@@ -1,122 +1,114 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { useState } from 'react';
+import moviesData from './data/movies.json';
+import type { MovieItem } from './types/movie';
+import { Snowfall } from './components/Snowfall/Snowfall';
+import { Header } from './components/Header/Header';
+import { QuizHud } from './components/QuizHud/QuizHud';
+import { IntroScreen } from './components/IntroScreen/IntroScreen';
+import { QuizCard } from './components/QuizCard/QuizCard';
+import { ResultScreen } from './components/ResultScreen/ResultScreen';
+import styles from './App.module.css';
+
+type GamePhase = 'intro' | 'playing' | 'result';
+
+// L'ordre du fichier JSON est volontairement conservé tel quel (running gag « milliardaire »).
+const MOVIES: MovieItem[] = moviesData as MovieItem[];
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [phase, setPhase] = useState<GamePhase>('intro');
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [score, setScore] = useState(0);
+  const [userAnswer, setUserAnswer] = useState<boolean | null>(null);
+
+  const totalMovies = MOVIES.length;
+  const currentMovie = MOVIES[currentIndex];
+
+  const resetProgress = () => {
+    setCurrentIndex(0);
+    setScore(0);
+    setUserAnswer(null);
+  };
+
+  const handleStart = () => {
+    resetProgress();
+    setPhase('playing');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleReturnHome = () => {
+    resetProgress();
+    setPhase('intro');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleAnswer = (guessedExists: boolean) => {
+    if (userAnswer !== null || !currentMovie) return;
+    setUserAnswer(guessedExists);
+    if (guessedExists === currentMovie.exists) {
+      setScore((prev) => prev + 1);
+    }
+  };
+
+  const handleNext = () => {
+    if (currentIndex + 1 >= totalMovies) {
+      setPhase('result');
+    } else {
+      setCurrentIndex((prev) => prev + 1);
+      setUserAnswer(null);
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const progressPercent =
+    totalMovies > 0
+      ? ((currentIndex + (userAnswer !== null ? 1 : 0)) / totalMovies) * 100
+      : 0;
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <div className={styles.shell}>
+      <Snowfall />
+      <Header />
 
-      <div className="ticks"></div>
+      {phase === 'playing' && currentMovie && (
+        <QuizHud
+          currentStep={currentIndex + 1}
+          totalSteps={totalMovies}
+          score={score}
+          progressPercent={progressPercent}
+        />
+      )}
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+      <main className={styles.main}>
+        {phase === 'intro' && (
+          <IntroScreen totalMovies={totalMovies} onStart={handleStart} />
+        )}
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+        {phase === 'playing' && currentMovie && (
+          <QuizCard
+            movie={currentMovie}
+            userAnswer={userAnswer}
+            isLast={currentIndex + 1 >= totalMovies}
+            onAnswer={handleAnswer}
+            onNext={handleNext}
+          />
+        )}
+
+        {phase === 'result' && (
+          <ResultScreen
+            score={score}
+            total={totalMovies}
+            onReturnHome={handleReturnHome}
+          />
+        )}
+      </main>
+
+      {phase === 'intro' && (
+        <footer className={styles.footer}>
+          Aucun bûcheron en chemise à carreaux n’a été maltraité durant la création de ce quiz.
+        </footer>
+      )}
+    </div>
+  );
 }
 
-export default App
+export default App;

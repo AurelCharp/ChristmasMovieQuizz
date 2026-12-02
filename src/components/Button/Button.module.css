@@ -1,0 +1,64 @@
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 56px;
+  padding: 0.9rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  border: 2px solid transparent;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+  overflow: hidden;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+.button:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.exists {
+  background: linear-gradient(180deg, var(--green-btn-top) 0%, var(--green-btn-bottom) 100%);
+  color: #ffffff;
+  border-color: rgba(250, 226, 156, 0.65);
+  box-shadow: 0 8px 20px rgba(17, 83, 45, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.fake {
+  background: linear-gradient(180deg, var(--red-btn-top) 0%, var(--red-btn-bottom) 100%);
+  color: #ffffff;
+  border-color: rgba(250, 226, 156, 0.65);
+  box-shadow: 0 8px 20px rgba(127, 16, 33, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.gold {
+  background: linear-gradient(180deg, #fae094 0%, #d49b35 100%);
+  color: #360c14;
+  border-color: #fff4d1;
+  box-shadow: 0 10px 22px rgba(157, 109, 31, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+@media (min-width: 1024px) {
+  .button {
+    min-height: 62px;
+    padding: 1rem 1.85rem;
+    font-size: 1.08rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}

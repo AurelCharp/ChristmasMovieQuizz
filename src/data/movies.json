@@ -1,0 +1,160 @@
+[
+  {
+    "id": "chalet-a-vendre-coeur-a-prendre",
+    "title": "Chalet à vendre, cœur à prendre",
+    "exists": true,
+    "poster": "chalet-a-vendre-coeur-a-prendre.jpg",
+    "synopsis": "Kelly, une avocate malchanceuse en amour, décide de passer un dernier Noël dans le chalet de sa famille avant qu'il ne soit vendu. Sur place, elle fait la rencontre de Forest, un charmant artisan venu effectuer des réparations. Elle commence à croire qu'il s'agit de l'homme idéal, jusqu'à ce qu'elle découvre la vérité : il est en réalité le promoteur immobilier qui a acheté le chalet pour le raser (2021)",
+    "badge": "Certifié 100% Promoteur repenti"
+  },
+  {
+    "id": "une-styliste-a-noel-chez-les-alpagas",
+    "title": "Une styliste à Noël chez les Alpagas",
+    "exists": true,
+    "poster": "une-styliste-a-noel-chez-les-alpagas.jpg",
+    "synopsis": "Jess quitte son poste dans la mode à New York pour lancer sa propre ligne de tricots durables et participer à un concours de Noël. Elle s'associe à Andrew, un père célibataire éleveur d'alpagas, afin de créer des pièces et de soutenir l'activité de la ferme.",
+    "badge": "Garanti 100% Laine & Alpagas"
+  },
+  {
+    "id": "la-magie-de-noel-a-maple-creek",
+    "title": "La magie de Noël à Maple Creek",
+    "exists": false,
+    "funnyNote": "C’est une ville de la municipalité rurale de Maple Creek au sud du Canada. Bien que ce charmant village fondé à en 1882 existe réellement, le film lui, pas encore.",
+    "badge": "Vrai village, faux téléfilm"
+  },
+  {
+    "id": "le-milliardaire-et-le-pere-noel",
+    "title": "Le milliardaire et le père Noël",
+    "exists": false,
+    "funnyNote": "On sait qu’il y a toujours des milliardaires ou des vrais princes de Principauté qui n’existent pas dans l’histoire, mais ce milliardaire là n’a pas encore rencontré le Père Noël.",
+    "badge": "Alerte Milliardaire #1"
+  },
+  {
+    "id": "un-heritage-sous-la-neige",
+    "title": "Un héritage sous la neige",
+    "exists": false,
+    "funnyNote": "Inutile de creuser, aucun héritage ne se trouvera sous la neige.",
+    "badge": "Pelle non fournie"
+  },
+  {
+    "id": "recherche-fiance-pour-noel",
+    "title": "Recherche fiancé pour Noël",
+    "exists": true,
+    "poster": "recherche-fiance-pour-noel.jpg",
+    "synopsis": "Merry Griffin est connue sur les réseaux sociaux pour ses conseils amoureux. N'ayant pas trouvé l'amour elle-même, elle invente un fiancé idéal pour illustrer un livre. Lorsqu'une éditrice décide de le publier, Merry se retrouve piégée et se rend dans le Vermont pour les fêtes avec sa meilleure amie, où elle fait la rencontre d'un travailleur humanitaire qui bouleverse ses certitudes.",
+    "badge": "Vu sur TF1 à 14h"
+  },
+  {
+    "id": "coup-de-foudre-a-la-fabrique-de-biscuits",
+    "title": "Coup de foudre à la fabrique de biscuits",
+    "exists": false,
+    "funnyNote": "Ce titre est si prometteur ! Il sent bon l’amour et le pain d’épice mais il n’existe pas !",
+    "badge": "Parfum Cannelle & Illusion"
+  },
+  {
+    "id": "un-prince-en-cadeau",
+    "title": "Un prince en cadeau",
+    "exists": true,
+    "poster": "un-prince-en-cadeau.jpg",
+    "synopsis": "Lindsay dirige l'antenne new-yorkaise de la fondation Cœurs en fête. Invitée au royaume de Venessia pour le centenaire de l'organisation, elle est en compétition pour un poste de direction internationale tout en préparant un gala aux côtés du prince héritier Aiden.",
+    "badge": "Principauté imaginaire approuvée"
+  },
+  {
+    "id": "un-festival-pour-noel",
+    "title": "Un festival pour Noël",
+    "exists": true,
+    "poster": "un-festival-pour-noel.jpg",
+    "synopsis": "Allie, jeune vétérinaire, s'apprête à quitter Evergreen pour rejoindre son petit ami à Washington. Ryan, médecin veuf, et sa fille Zoé font une halte dans la ville en route pour la Floride. Zoé fait un vœu sur une boule de neige magique et une tempête bloque leur départ. Contraints de rester, ils se rapprochent d'Allie.",
+    "badge": "Boule de neige magique incluse"
+  },
+  {
+    "id": "au-secours-je-suis-dans-un-film-de-noel",
+    "title": "Au secours je suis dans un film de noël",
+    "exists": true,
+    "poster": "au-secours-je-suis-dans-un-film-de-noel.jpg",
+    "synopsis": "Eve et Lacy souhaitent vivre Noël comme si elles étaient dans un vrai film de Noël. Leur souhait est exaucé et elles se retrouvent piégées dans ce qui semble être un vrai film de Noël ! Elles se réveillent alors dans Christmas Town, la ville parfaite d’un Noël parfait. Mais tout ne semble pas si idéal qu’il n’y paraît…",
+    "badge": "Méta-Noël certifié"
+  },
+  {
+    "id": "un-milliardaire-dans-ma-cheminee",
+    "title": "Un milliardaire dans ma cheminée",
+    "exists": false,
+    "funnyNote": "Toujours pas de milliardaire au pied du sapin, ou dans la cheminée ! Continuez d'espérer !",
+    "badge": "Alerte Milliardaire #2"
+  },
+  {
+    "id": "mon-voisin-ce-cadeau-de-noel",
+    "title": "Mon voisin, ce cadeau de Noël",
+    "exists": false,
+    "funnyNote": "Les voisins, c’est comme la famille, on ne les choisit pas et on ne les reçoit pas en cadeau.",
+    "badge": "Non échangeable, non remboursable"
+  },
+  {
+    "id": "la-recette-du-coup-de-foudre",
+    "title": "La recette du coup de foudre",
+    "exists": true,
+    "poster": "la-recette-du-coup-de-foudre.jpg",
+    "synopsis": "Natalie, passionnée de pâtisserie, vend ses cupcakes dans un camion à San Francisco. Elle hérite d'une remise attenante à une pâtisserie léguée à Eric, un financier divorcé. Face aux difficultés de vente du bien classé, ils décident de rouvrir la pâtisserie ensemble. Malgré les obstacles, ils réussissent l'ouverture avec l'aide de leurs amis.",
+    "badge": "Cupcakes & Financier divorcé"
+  },
+  {
+    "id": "jai-epouse-le-frere-du-pere-noel",
+    "title": "J'ai épousé le frère du Père Noël",
+    "exists": false,
+    "funnyNote": "Fake News : le père Noël n’a pas de frère.",
+    "badge": "Vérifié par les lutins"
+  },
+  {
+    "id": "un-fiance-tombe-du-traineau",
+    "title": "Un fiancé tombé du traîneau",
+    "exists": false,
+    "funnyNote": "On aurait aimé que pour une fois, ce soit le fiancé qui soit un peu maladroit et qui tombe du traineau ! Mais dans les téléfilms de Noël, c’est toujours la demoiselle qui est en détresse avec un pneu crevé sur sa voiture de luxe ou qui renverse son chocolat chaud sur un bel inconnu.",
+    "badge": "Cliché inversé introuvable"
+  },
+  {
+    "id": "la-tempete-de-noel",
+    "title": "La tempête de Noël",
+    "exists": true,
+    "poster": "la-tempete-de-noel.jpg",
+    "synopsis": "Lors d'un voyage d'affaires en Indiana, Kayley, organisatrice d'événements, et Brett, agent sportif, se retrouvent bloqués par une tempête de neige, incapables de rentrer chez eux pour Noël. Déterminés à rejoindre New York avant le réveillon, ils décident de faire équipe pour trouver une solution.",
+    "badge": "Aéroport enneigé garanti"
+  },
+  {
+    "id": "mon-milliardaire-de-noel",
+    "title": "Mon milliardaire de Noël",
+    "exists": true,
+    "poster": "mon-milliardaire-de-noel.jpg",
+    "synopsis": "Chance possède une boutique de cadeaux dont les affaires marchent mal. À l'approche de Noël, elle est embauchée par William, un entrepreneur richissime en quête du cadeau parfait pour demander sa fiancée Leyla en mariage. Alors que Chance va tout faire pour mieux connaître Leyla et lui trouver les plus beaux cadeaux, William va vite tomber sous son charme…",
+    "badge": "Alerte Milliardaire #3 — Le VRAI !"
+  },
+  {
+    "id": "le-dernier-train-pour-christmas-lake",
+    "title": "Le dernier train pour Christmas Lake",
+    "exists": false,
+    "funnyNote": "Christmas Lake existe bien et est situé dans la banlieue ouest de Minneapolis, entre Shorewood et Chanhassen dans l'État du Minnesota. Par contre, on ne connaît pas l'horaire du dernier train.",
+    "badge": "Train supprimé pour cause de neige"
+  },
+  {
+    "id": "une-seconde-chance-sous-le-gui",
+    "title": "Une seconde chance sous le gui",
+    "exists": false,
+    "funnyNote": "Ce film n’a pas encore été écrit mais cela sera peut être le cas dès l’année prochaine !",
+    "badge": "Scénario en cours chez M6"
+  },
+  {
+    "id": "le-voeu-magique-de-noel",
+    "title": "Le voeu magique de Noël",
+    "exists": true,
+    "poster": "le-voeu-magique-de-noel.jpg",
+    "synopsis": "Emma, mère célibataire, vit avec sa fille Lily. À l'approche de Noël, Lily, souhaitant voir sa mère en couple, participe et remporte un concours de vœux dans un grand magasin. Zach, un employé dévoué, s'efforce de réaliser le souhait de Lily en faisant venir Clark de New York pour rencontrer Emma.",
+    "badge": "Diffusé sur TMC"
+  },
+  {
+    "id": "un-noel-chez-ausha",
+    "title": "Un noël chez Ausha",
+    "exists": false,
+    "poster": "cover.jpg",
+    "funnyNote": "Vous y avez cru ?",
+    "badge": "Édition Spéciale Ausha"
+  }
+]

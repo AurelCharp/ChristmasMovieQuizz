@@ -1,0 +1,89 @@
+.snowLayer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.snowflake {
+  position: absolute;
+  top: -10vh;
+  color: rgba(255, 250, 240, 0.72);
+  text-shadow: 0 0 8px rgba(250, 226, 156, 0.5);
+  user-select: none;
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes snowfall {
+  0% {
+    transform: translate3d(0, -5vh, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(var(--drift, 20px), 52vh, 0) rotate(180deg);
+  }
+  100% {
+    transform: translate3d(calc(var(--drift, 20px) * -0.5), 112vh, 0) rotate(360deg);
+  }
+}
+
+.bokehOrb {
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -2;
+  filter: blur(28px);
+  opacity: 0.35;
+  animation: bokehPulse 7s ease-in-out infinite alternate;
+}
+
+.orb1 {
+  width: 220px;
+  height: 220px;
+  top: 4%;
+  left: -40px;
+  background: radial-gradient(circle, #ffe49c, transparent 70%);
+}
+
+.orb2 {
+  width: 260px;
+  height: 260px;
+  bottom: 6%;
+  right: -60px;
+  background: radial-gradient(circle, #f3b84d, transparent 70%);
+  animation-delay: 2.5s;
+}
+
+.orb3 {
+  width: 180px;
+  height: 180px;
+  top: 45%;
+  right: 8%;
+  background: radial-gradient(circle, #2ea86f, transparent 70%);
+  opacity: 0.22;
+  animation-delay: 4s;
+}
+
+@keyframes bokehPulse {
+  from {
+    transform: scale(0.95);
+    opacity: 0.22;
+  }
+  to {
+    transform: scale(1.12);
+    opacity: 0.42;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowflake,
+  .bokehOrb {
+    animation: none;
+  }
+
+  .snowflake {
+    display: none;
+  }
+}

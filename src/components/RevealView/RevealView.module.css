@@ -1,0 +1,201 @@
+.stage {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  animation: revealEnter 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes revealEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1.15rem;
+  border-radius: var(--radius-md);
+  font-weight: 800;
+}
+
+.bannerCorrect {
+  background: linear-gradient(135deg, #e2f6ea 0%, #cbeed9 100%);
+  border: 2px solid #248a4f;
+  color: #0f4e2a;
+}
+
+.bannerWrong {
+  background: linear-gradient(135deg, #fde8ec 0%, #f8cfd7 100%);
+  border: 2px solid #b81d33;
+  color: #6d0e1d;
+}
+
+.verdictText {
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.stamp {
+  display: inline-block;
+  padding: 0.34rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 2.5px solid currentColor;
+  transform: rotate(-3deg);
+  animation: stampSlam 0.36s cubic-bezier(0.2, 0.9, 0.3, 1.3) both;
+}
+
+.stampReal {
+  color: #136235;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.stampFake {
+  color: #9e1529;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+@keyframes stampSlam {
+  0% {
+    opacity: 0;
+    transform: scale(1.9) rotate(-14deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-3deg);
+  }
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.38rem, 4vw, 2.05rem);
+  font-weight: 800;
+  color: var(--bg-crimson);
+  margin: 0;
+  text-align: center;
+}
+
+.mediaGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  align-items: center;
+}
+
+.synopsisPanel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+  text-align: left;
+  width: 100%;
+}
+
+.synopsisLabel {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--bg-pine);
+  margin: 0;
+}
+
+.synopsisText {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.68;
+  color: var(--ink-dark);
+}
+
+.fakeNoteBox {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  padding: 1.65rem 1.4rem;
+  background:
+    radial-gradient(circle at top right, rgba(217, 167, 74, 0.22), transparent 55%),
+    rgba(89, 13, 27, 0.06);
+  border: 2px dashed var(--gold-main);
+  border-radius: var(--radius-md);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+}
+
+.fakeNoteText {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  line-height: 1.58;
+  color: var(--ink-dark);
+}
+
+@media (min-width: 680px) {
+  .mediaGrid {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .stage {
+    gap: 1.75rem;
+  }
+
+  .banner {
+    padding: 1.05rem 1.4rem;
+  }
+
+  .verdictText {
+    font-size: 1.1rem;
+  }
+
+  .mediaGrid {
+    gap: 2.25rem;
+  }
+
+  .synopsisPanel {
+    gap: 1.05rem;
+  }
+
+  .synopsisText {
+    font-size: 1.06rem;
+    line-height: 1.78;
+  }
+
+  .fakeNoteBox {
+    padding: 2.25rem 2rem;
+    gap: 1.15rem;
+  }
+
+  .fakeNoteText {
+    font-size: 1.28rem;
+    line-height: 1.65;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stage,
+  .stamp {
+    animation: none;
+  }
+}

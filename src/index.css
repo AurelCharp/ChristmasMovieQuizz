@@ -1,11 +1,11 @@
 :root {
-  --bg-crimson: #590d1b;
-  --bg-crimson-dark: #350610;
-  --bg-pine: #0d2b21;
-  --bg-pine-deep: #071b14;
+  --bg-crimson: #b81124;
+  --bg-crimson-dark: #8c0a18;
+  --bg-pine: #0f3d2b;
+  --bg-pine-deep: #09261b;
 
-  --gold-light: #fae29c;
-  --gold-main: #d9a74a;
+  --gold-light: #ffe799;
+  --gold-main: #dfa83c;
   --gold-deep: #9d6d1f;
 
   --cream-bg: #fdf8ee;
@@ -26,21 +26,21 @@
   --radius-md: 14px;
   --radius-pill: 999px;
 
-  --container-max: 720px;
-  --container-wide: 780px;
+  --container-max: 760px;
+  --container-wide: 820px;
 }
 
 @media (min-width: 1024px) {
   :root {
-    --container-max: 900px;
-    --container-wide: 940px;
+    --container-max: 960px;
+    --container-wide: 1000px;
   }
 }
 
 @media (min-width: 1280px) {
   :root {
-    --container-max: 980px;
-    --container-wide: 1040px;
+    --container-max: 1060px;
+    --container-wide: 1120px;
   }
 }
 
@@ -64,11 +64,11 @@ body {
 
 body {
   background:
-    radial-gradient(circle at 15% 15%, rgba(250, 226, 156, 0.2) 0%, transparent 32%),
-    radial-gradient(circle at 85% 20%, rgba(217, 167, 74, 0.18) 0%, transparent 34%),
-    radial-gradient(circle at 80% 85%, rgba(25, 110, 72, 0.35) 0%, transparent 45%),
-    radial-gradient(circle at 20% 85%, rgba(160, 24, 48, 0.35) 0%, transparent 45%),
-    linear-gradient(155deg, var(--bg-crimson) 0%, var(--bg-crimson-dark) 48%, var(--bg-pine) 100%);
+    radial-gradient(circle at 15% 15%, rgba(255, 224, 130, 0.24) 0%, transparent 34%),
+    radial-gradient(circle at 85% 20%, rgba(217, 167, 74, 0.2) 0%, transparent 34%),
+    radial-gradient(circle at 80% 85%, rgba(25, 120, 78, 0.42) 0%, transparent 46%),
+    radial-gradient(circle at 20% 85%, rgba(220, 24, 44, 0.42) 0%, transparent 45%),
+    linear-gradient(155deg, #c91226 0%, var(--bg-crimson-dark) 48%, var(--bg-pine) 100%);
   background-attachment: fixed;
 }
 

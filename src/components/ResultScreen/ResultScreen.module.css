@@ -19,7 +19,7 @@
   align-items: center;
   justify-content: center;
   padding: 1.2rem 2.25rem;
-  background: linear-gradient(145deg, #630f20 0%, #3d0712 100%);
+  background: linear-gradient(145deg, #c61327 0%, #8a0a18 100%);
   border: 2.5px solid var(--gold-main);
   border-radius: var(--radius-md);
   color: var(--gold-light);

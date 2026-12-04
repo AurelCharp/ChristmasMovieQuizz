@@ -88,6 +88,7 @@
   color: var(--bg-crimson);
   margin: 0;
   text-align: center;
+  text-wrap: balance;
 }
 
 .mediaGrid {

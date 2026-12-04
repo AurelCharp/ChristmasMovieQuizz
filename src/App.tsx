@@ -80,7 +80,7 @@ function App() {
 
       <main className={styles.main}>
         {phase === 'intro' && (
-          <IntroScreen totalMovies={totalMovies} onStart={handleStart} />
+          <IntroScreen onStart={handleStart} />
         )}
 
         {phase === 'playing' && currentMovie && (

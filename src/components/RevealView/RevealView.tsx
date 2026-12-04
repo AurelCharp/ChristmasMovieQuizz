@@ -27,8 +27,8 @@ export function RevealView({
         <span className={styles.verdictText}>
           <span aria-hidden="true">{isCorrect ? '🎉' : '❄️'}</span>
           {isCorrect
-            ? 'Bravo ! Bien vu !'
-            : 'Raté ! La magie de Noël vous a piégé…'}
+            ? 'Bonne réponse !'
+            : 'Mauvaise réponse !'}
         </span>
         <span
           className={`${styles.stamp} ${
@@ -39,7 +39,7 @@ export function RevealView({
         </span>
       </div>
 
-      <h2 className={styles.title}>« {movie.title} »</h2>
+      <h2 className={styles.title}>{`«\u00A0${movie.title}\u00A0»`}</h2>
 
       {movie.exists ? (
         <div className={styles.mediaGrid}>

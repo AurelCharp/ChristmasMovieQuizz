@@ -12,7 +12,7 @@ export function QuestionView({ title, onAnswer }: QuestionViewProps) {
       <p className={styles.prompt}>Ce téléfilm de Noël existe-t-il vraiment ?</p>
 
       <div className={styles.titleBox}>
-        <h2 className={styles.title}>« {title} »</h2>
+        <h2 className={styles.title}>{`«\u00A0${title}\u00A0»`}</h2>
       </div>
 
       <div className={styles.choiceGrid}>
